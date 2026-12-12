@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DocuFlow - Processing Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+        }
+
+        .header {
+            background: #2563eb;
+            color: white;
+            padding: 18px 40px;
+        }
+
+        .header h2 {
+            margin: 0;
+        }
+
+        .container {
+            width: 700px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+
+        .result-box {
+            background: #f8fafc;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        .field {
+            margin: 12px 0;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin-top: 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>DocuFlow</h2>
+</div>
+
+<div class="container">
+
+    <h1>Processing Result</h1>
+
+    <p class="success">
+        ✓ Document processed successfully
+    </p>
+
+    <div class="result-box">
+
+        <div class="field">
+            <span class="label">Document Type:</span>
+            Invoice
+        </div>
+
+        <div class="field">
+            <span class="label">Invoice Number:</span>
+            INV-1001
+        </div>
+
+        <div class="field">
+            <span class="label">Customer:</span>
+            ABC Limited
+        </div>
+
+        <div class="field">
+            <span class="label">Invoice Date:</span>
+            01/12/2026
+        </div>
+
+        <div class="field">
+            <span class="label">Amount:</span>
+            £1,250
+        </div>
+
+        <div class="field">
+            <span class="label">Status:</span>
+            Processed
+        </div>
+
+    </div>
+
+    <button onclick="window.location.href='upload.html'">
+        Upload Another Document
+    </button>
+</div>
+
+</body>
+
+</html>

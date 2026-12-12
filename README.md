@@ -1,5 +1,11 @@
 # DocuFlow Test Automation
- 
+[![CI Status](https://github.com/nilavarasi-raj/docuflow-test-automation/actions/workflows/playwright-tests.yml/badge.svg?branch=main)](https://github.com/nilavarasi-raj/docuflow-test-automation/actions/workflows/playwright-tests.yml)
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Playwright](https://img.shields.io/badge/Playwright-1.65.2-green)
+![Pytest](https://img.shields.io/badge/Pytest-9.2.0-blue)
+![Tests](https://img.shields.io/badge/Tests-9%20Passed-brightgreen)
+![Allure](https://img.shields.io/badge/Reporting-Allure-orange) 
+
 A Python Playwright automation mini-project demonstrating UI automation,
 Page Object Model (POM), functional testing, negative testing,
 Boundary Value Analysis, regression testing, and automated test reporting.
@@ -354,6 +360,26 @@ The project includes a GitHub Actions workflow.
 Workflow file:
  
 `.github/workflows/playwright-tests.yml`
+### CI/CD Execution Results
+
+The automation suite was successfully executed using
+GitHub Actions on an Ubuntu Linux runner.
+
+| Metric | Result |
+|---|---|
+| Pipeline Status | Success |
+| Total Test Cases | 9 |
+| Passed | 9 |
+| Failed | 0 |
+| Warnings | 0 |
+| Pass Rate | 100% |
+| Test Execution Time | 7.95 seconds |
+| Pipeline Duration | 47 seconds |
+| Browser | Chromium |
+| Execution Mode | Headless |
+| Report Artifacts | Successfully generated |
+
+[View Successful CI/CD Execution](https://github.com/nilavarasi-raj/docuflow-test-automation/actions/runs/48992239466)
  
 ### Workflow Triggers
  
